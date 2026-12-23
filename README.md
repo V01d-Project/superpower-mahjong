@@ -95,3 +95,7 @@ P2P 浏览器验收：`npm.cmd run build` 后运行 `node scripts/p2p-browser-te
 验收脚本：`node scripts/reconnect-browser-test.cjs`，两个浏览器上下文三席、真实公共信令、刷新前后手牌和牌河对比、完整 P2P 与单机牌局；并在 headless 浏览器运行明确标注的规则固定牌面，验证双立直后暗杠岭上和牌及实体牌/点数守恒。固定牌面不会注入产品牌局。结果分别见 reconnect-browser-results.json、riichi-browser-results.json。
 
 本次本地验收：`npm.cmd test` → `Test Files 11 passed (11)`、`Tests 119 passed (119)`，无 skip；`npm.cmd run build` → `65 modules transformed`、构建通过。完整真实 P2P 一局、加入者/房主刷新、单机两局均通过（reconnect-browser-results.json）；最终构建再次验证刷新与缺失房主存档提示、固定规则牌面结算（refresh-browser-results.json）。两次浏览器运行 `consoleErrors=[]`、`pageErrors=[]`、`ok=true`。固定规则牌面为双立直后暗杠岭上自摸，6 番 60 符，牌与点数守恒；没有声称随机 UI 对局自然出现该牌型。未 commit、push 或发布。
+
+## 许可
+
+MIT + NO CLAUDE License (MITNC-1.0)，见 [LICENSE](LICENSE)。允许使用、修改、再分发与商用，但明确排除 Anthropic 及其关联方；详细条款见 LICENSE。
